@@ -1,7 +1,8 @@
 public class Pen {
  Display_triangle t1;
     point position;
-    Pen(){
+    Pen(Display_triangle t1){
+        this.t1 = t1;
         position = new point(0,0);
     }
     Pen(point other , Display_triangle t1 ){

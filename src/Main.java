@@ -11,12 +11,21 @@ public class Main {
 //t1.Display();
 
 
+        Display_triangle t1 = new Display_triangle();
+        Pen dollar = new Pen(t1);
 
-point p1 = new point(300,500);
-point p2 = new point(250,800);
-Display_triangle t1 = new Display_triangle();
-        Pen picasso = new Pen(p1 , t1);
-        picasso.lineTo(p2);
+        dollar.moveTo(new point(200,100));
+        dollar.lineTo(new point(220,180));
+        dollar.lineTo(new point(300,180));
+        dollar.lineTo(new point(240,220));
+        dollar.lineTo(new point(260,300));
+        dollar.lineTo(new point(200,250));
+        dollar.lineTo(new point(140,300));
+        dollar.lineTo(new point(160,220));
+        dollar.lineTo(new point(100,180));
+        dollar.lineTo(new point(180,180));
+        dollar.lineTo(new point(200,100));
+
 t1.Display();
         }
     }
